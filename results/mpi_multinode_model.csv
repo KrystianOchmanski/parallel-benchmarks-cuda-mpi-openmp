@@ -1,0 +1,4 @@
+scenario,scale,dataset,n_elements,base_total_ms,base_exchange_ms,base_non_exchange_ms,model_total_ms,delta_pct
+slow,2.0,uniform_1000000000.bin,1000000000,9652.0,1869.0,7783.0,11521.0,19.36386241193535
+medium,1.0,uniform_1000000000.bin,1000000000,9652.0,1869.0,7783.0,9652.0,0.0
+fast,0.6,uniform_1000000000.bin,1000000000,9652.0,1869.0,7783.0,8904.4,-7.745544964774144

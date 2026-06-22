@@ -1,0 +1,9 @@
+label,n_elements,total_ms_mean,sort_ms_mean,runs
+cuda,10000000,250.4,13.0474,5
+cuda,50000000,460.6,61.32714,5
+mpi_sample_sort,10000000,89.4,59.8,5
+mpi_sample_sort,50000000,509.4,367.8,5
+openmp,10000000,148.2,81.0,5
+openmp,50000000,550.0,274.0,5
+sequential,10000000,274.2,171.0,5
+sequential,50000000,1365.6,894.2,5
